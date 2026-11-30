@@ -1,7 +1,8 @@
 # Food site — maintainer rules
 
 **This file is the single rulebook** for anyone editing this folder (any AI tool or a person).
-`README.md` says what the site is; `kitchen-app/DEPLOY.md` says how to publish it. When a rule changes, change it here.
+`README.md` says what the site is; `kitchen-app/DEPLOY.md` says how to publish it and how to work across computers
+(Windows + Mac). When a rule changes, change it here.
 Last consolidated: 2026-11-04. Version control switched to GitHub only: 2026-11-30.
 
 ---
@@ -14,7 +15,8 @@ Last consolidated: 2026-11-04. Version control switched to GitHub only: 2026-11-
 4. `cd kitchen-app && python build-index.py` — rebuilds the app data from index.html
 5. `python check.py` → must end with **0 errors**
 6. Check layout at **412 / 810 / 1080 / 1440 / 2560 / 3440 px, in EN and 中文** (§6)
-7. Commit to `main` with a message that says what changed, and push to GitHub (Pages rebuilds from `main`)
+7. Commit with a message that says what changed and push — on a computer straight to `main`; from a cloud session
+   to a branch + pull request that Shara merges (§7). Pages rebuilds from `main`
 8. Report what you verified. Don't ask Shara to check it for you.
 
 ---
@@ -140,9 +142,11 @@ inside a wide page opts out by re-asserting `display:table / table-row / table-c
 </div>
 ```
 `.final-photo` is 180×180, `object-fit: cover`; `onerror` hides the slot until a photo exists.
+- Shara supplies the images for new pages (photo or sticker). Full-size originals stay in Google Drive —
+  photos in `My Drive/Photo/手帐素材/recipe-photos/{slug}/`, stickers as below — never in this repo (it is public,
+  and the app precaches every photo).
 - Photos go in `images/{slug}/` next to the page: **JPEG, ~800px wide, ~100 KB**. Older placeholders say
-  `Final.png` — change the extension when you add the photo. Keep full-size originals outside this folder
-  (the repo is public and the app precaches every photo). check.py warns on images > 500 KB.
+  `Final.png` — change the extension when you add the photo. check.py warns on images > 500 KB.
 - Step photos (北海道面包): `.step-photo` stays hidden until its image loads, so missing step photos are invisible.
 
 **Dish stickers (插画贴纸)** — when there is no real photo, the slot shows the dish's sticker instead:
@@ -156,9 +160,13 @@ inside a wide page opts out by re-asserting `display:table / table-row / table-c
 - Files: `assets/stickers/sm/NNN.webp` (160×120, every menu dish) and `lg/NNN.webp` (640×480, only dishes with a recipe
   page). `NNN` and the dish ↔ page mapping are in `assets/stickers/index.csv`. Never name a sticker `Final.*` — the app
   would take it as the dish photo.
-- Source PNGs (1254², ~1.8 MB each — never copy them in): `G:\My Drive\Photo\手帐素材\menu-stickers\`.
-  Web copies are made by `assets/stickers/make_stickers.py` (trim → 4:3 → WebP); a new recipe page for a menu dish
-  needs its `lg/NNN.webp`: `python assets/stickers/make_stickers.py "<source folder>" --lg NNN`.
+- Source PNGs (1254², ~1.8 MB each — never copy them in): Google Drive `My Drive/Photo/手帐素材/menu-stickers/<分类>/NNN-菜名.png`
+  — Windows `G:\My Drive\…`, Mac `~/Library/CloudStorage/GoogleDrive-<account>/My Drive/…`. Shara adds each new PNG
+  there plus a row in its `菜名与文件对照表.csv`.
+  Web copies are made by `assets/stickers/make_stickers.py` (trim → 4:3 → WebP), which finds the Drive folder by itself
+  on either OS. Always pass `--only` so it opens just those PNGs (a full rebuild makes a Mac download ~420 MB):
+  new dish with a recipe page `python3 assets/stickers/make_stickers.py --only NNN --lg NNN`; menu-only dish
+  `--only NNN`. Then add the row to `index.csv` (the script prints a reminder).
 
 ### 4.4 Bilingual (EN / 中文)
 - Toggle markup: `<div class="lang-toggle"><button type="button" data-lang="en" class="active">EN</button><button type="button" data-lang="zh">中文</button></div>`
@@ -224,6 +232,10 @@ inside a wide page opts out by re-asserting `display:table / table-row / table-c
 ## 7. Version control — GitHub only (since 2026-11-30)
 - Every change is a commit on `main`, pushed to `github.com/shara1206/shara-kitchen`. The commit history is the backup.
 - Before editing on any computer: Pull first, so you never edit a stale copy. After editing: Commit + Push.
+  Never leave unpushed changes on a computer — Shara works on several (Windows and Mac).
+- A cloud session (Claude working in its own clone) pushes a branch and opens a pull request; Shara merges it on
+  github.com. Computers then Pull before their next edit.
+- Step-by-step for Shara (first-time setup on a new computer, GitHub Desktop buttons, images): `kitchen-app/DEPLOY.md`.
 - To undo a change: GitHub Desktop → History → right-click the commit → **Revert changes in commit** (or `git revert <sha>`).
   To see an old version of a page: History, or the file's History on github.com.
 - `backup.py` and `.backups/` are retired — don't run `backup.py save`. The script stays in the repo for restoring old
