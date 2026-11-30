@@ -2,19 +2,20 @@
 
 **This file is the single rulebook** for anyone editing this folder (any AI tool or a person).
 `README.md` says what the site is; `kitchen-app/DEPLOY.md` says how to publish it. When a rule changes, change it here.
-Last consolidated: 2026-11-04.
+Last consolidated: 2026-11-04. Version control switched to GitHub only: 2026-11-30.
 
 ---
 
 ## 1. Every change — checklist
-1. `python backup.py save "说明这次改动"`
+1. Start from an up-to-date `main` (GitHub Desktop: Fetch / Pull origin). **Version control is GitHub only** (§7) — no `backup.py` snapshots
 2. Edit — put the page in the right place (§2) and follow the page conventions (§4); every new page needs the
    noindex meta (§4.1)
 3. Sync navigation (§3): `index.html` always; `menu.html` only for dishes Shara has made
 4. `cd kitchen-app && python build-index.py` — rebuilds the app data from index.html
 5. `python check.py` → must end with **0 errors**
 6. Check layout at **412 / 810 / 1080 / 1440 / 2560 / 3440 px, in EN and 中文** (§6)
-7. Report what you verified. Don't ask Shara to check it for you.
+7. Commit to `main` with a message that says what changed, and push to GitHub (Pages rebuilds from `main`)
+8. Report what you verified. Don't ask Shara to check it for you.
 
 ---
 
@@ -141,7 +142,7 @@ inside a wide page opts out by re-asserting `display:table / table-row / table-c
 `.final-photo` is 180×180, `object-fit: cover`; `onerror` hides the slot until a photo exists.
 - Photos go in `images/{slug}/` next to the page: **JPEG, ~800px wide, ~100 KB**. Older placeholders say
   `Final.png` — change the extension when you add the photo. Keep full-size originals outside this folder
-  (backups copy everything; the app precaches every photo). check.py warns on images > 500 KB.
+  (the repo is public and the app precaches every photo). check.py warns on images > 500 KB.
 - Step photos (北海道面包): `.step-photo` stays hidden until its image loads, so missing step photos are invisible.
 
 **Dish stickers (插画贴纸)** — when there is no real photo, the slot shows the dish's sticker instead:
@@ -220,15 +221,13 @@ inside a wide page opts out by re-asserting `display:table / table-row / table-c
 
 ---
 
-## 7. Backup
-```bash
-python backup.py save "描述改动"   # snapshot before any edit
-python backup.py list              # list snapshots
-python backup.py restore <n>       # restore by number
-```
-- Copies everything except `.backups/` and `.git/`, and keeps the **10 newest** snapshots (older ones are deleted).
-- Where deleting is blocked (a mounted copy), it can't prune and snapshots pile up — check.py warns; delete the
-  oldest in Explorer. When deleting is allowed, it prunes automatically, so save sparingly if older restore points matter.
+## 7. Version control — GitHub only (since 2026-11-30)
+- Every change is a commit on `main`, pushed to `github.com/shara1206/shara-kitchen`. The commit history is the backup.
+- Before editing on any computer: Pull first, so you never edit a stale copy. After editing: Commit + Push.
+- To undo a change: GitHub Desktop → History → right-click the commit → **Revert changes in commit** (or `git revert <sha>`).
+  To see an old version of a page: History, or the file's History on github.com.
+- `backup.py` and `.backups/` are retired — don't run `backup.py save`. The script stays in the repo for restoring old
+  snapshots made before the switch (`python backup.py list` / `restore <n>`).
 
 ---
 
@@ -239,7 +238,7 @@ Food/
   menu.html           # dishes Shara has made
   wishlist.html       # 心愿菜单 (Google Apps Script backend: wishlist-apps-script.js)
   check.py            # consistency check — run after every change
-  backup.py           # snapshots → .backups/ (not published)
+  backup.py           # retired 2026-11-30 (GitHub is the version control); only for old .backups/ snapshots
   assets/             # lang.css, lang.js, scale.js, recipe-ui.js, icons/, logos, menu_pinyin.py (menu search index)
     stickers/         # dish stickers: sm/ (menu), lg/ (recipe headers), index.csv, make_stickers.py
   recipes/            # 有材料和步骤的具体做法 (92 pages); images/{slug}/

@@ -17,7 +17,7 @@ ingredient study notes and cooking-technique guides — plus a phone app built f
 
 ## Everyday commands
 ```bash
-python backup.py save "说明"                 # snapshot before editing
+# version control: GitHub only — Pull before editing, Commit + Push after (backup.py retired 2026-11-30)
 python check.py                              # links, index/menu rules, bilingual, image sizes
 cd kitchen-app && python build-index.py      # refresh the app after index.html changes
 ```
