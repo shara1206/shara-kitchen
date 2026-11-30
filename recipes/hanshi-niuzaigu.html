@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-zh-title="韩式炖牛仔骨（Sun Nong Dan 版） — Shara的学习笔记">
+<head>
+<meta charset="UTF-8" />
+<meta name="robots" content="noindex" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Korean Braised Short Ribs (Sun Nong Dan Style) — Shara's Study Notes</title>
+<link rel="stylesheet" href="../assets/lang.css" />
+<style>
+  :root { --bg:#fdf6ec; --card:#fff; --ink:#2b2b2b; --muted:#6b6b6b; --accent:#c97b3a; --accent-soft:#f3d9b1; --border:#ead7b7; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.7; font-family: 'Georgia', 'PingFang SC', 'Microsoft YaHei', serif; }
+  header { background: linear-gradient(135deg, var(--accent) 0%, #e0a060 100%); color: white; padding: 36px 24px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+  header .nav { max-width: min(92vw, 900px); margin: 0 auto 12px; font-family: 'Helvetica', 'PingFang SC', sans-serif; }
+  header .nav a { color: white; text-decoration: none; opacity: 0.9; font-size: 0.95rem; }
+  header .nav a:hover { opacity: 1; text-decoration: underline; }
+  main { max-width: min(92vw, 900px); margin: 0 auto; padding: 36px 24px 60px; }
+  .recipe-notes { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 24px 28px; margin-top: 0; }
+  .recipe-notes h3 { color: var(--accent); font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin: 22px 0 6px; }
+  .recipe-notes h3:first-child { margin-top: 0; }
+  .recipe-notes p { margin: 8px 0; line-height: 1.7; }
+  .recipe-notes ul, .recipe-notes ol { margin: 8px 0 8px 20px; padding: 0; }
+  .recipe-notes li { margin: 4px 0; line-height: 1.7; }
+  .recipe-notes a { color: var(--accent); }
+  .tip { background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; padding: 12px 16px; margin-top: 14px; font-size: 0.93rem; }
+  .source { color: var(--muted); font-size: 0.88rem; margin-top: 18px; }
+  footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 20px; border-top: 1px solid var(--border); margin-top: 40px; font-family: 'Helvetica', sans-serif; }
+  /* ── Ingredient tables ── */
+  .table-wrap { overflow-x: auto; }
+  table.ing { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  table.ing th, table.ing td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+  table.ing th { color: var(--accent); font-family: 'Helvetica', 'PingFang SC', sans-serif; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+  table.ing th.num, table.ing td.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  table.ing tr:last-child td { border-bottom: none; }
+  table.ing tr.opt td { color: var(--muted); }
+  table.ing tr.sub td { padding-top: 14px; color: var(--accent); font-family: 'Helvetica', 'PingFang SC', sans-serif; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; }
+  table.ing .note { display: block; color: var(--muted); font-size: 0.84rem; line-height: 1.5; margin-top: 2px; }
+  /* ── Header photo slot ── */
+  .header-title { max-width: min(92vw, 900px); margin: 0 auto; display: flex; align-items: center; gap: 16px; }
+  .header-text { flex: 1; min-width: 0; }
+  .header-title h1 { max-width: none; margin: 0; font-size: 2rem; line-height: 1.3; }
+  .header-title .meta { max-width: none; margin: 6px 0 0; opacity: 0.88; font-size: 0.9rem; font-style: italic; font-family: 'Helvetica', sans-serif; }
+  .final-photo { width: 180px; height: 180px; border-radius: 10px; overflow: hidden; flex-shrink: 0; box-shadow: 0 2px 10px rgba(0,0,0,0.25); border: 2px solid rgba(255,255,255,0.35); }
+  .final-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  @media (max-width: 640px) {
+    .header-title h1 { font-size: 1.5rem; }
+    .final-photo { width: 104px; height: 104px; }
+    main { padding: 22px 12px 48px; }
+    .recipe-notes { padding: 18px 16px; }
+  }
+  @media (max-width: 380px) {
+    .header-title h1 { font-size: 1.32rem; }
+    .final-photo { width: 84px; height: 84px; }
+    table.ing { font-size: 0.88rem; }
+    table.ing th, table.ing td { padding: 7px 6px; }
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="lang-toggle"><button type="button" data-lang="en" class="active">EN</button><button type="button" data-lang="zh">中文</button></div>
+    <div class="nav">
+      <a href="../index.html" data-en="&larr; Home" data-zh="&larr; 首页">&larr; Home</a>
+    </div>
+    <div class="header-title">
+      <div class="header-text">
+        <h1 data-en="Korean Braised Short Ribs (Sun Nong Dan Style)" data-zh="韩式炖牛仔骨（Sun Nong Dan 版）">Korean Braised Short Ribs (Sun Nong Dan Style)</h1>
+        <div class="meta" data-en="Beef &amp; Lamb · To try" data-zh="牛羊肉 · 待试">Beef &amp; Lamb · To try</div>
+      </div>
+      <div class="final-photo sticker">
+        <img src="../assets/stickers/lg/235.webp" alt="" width="640" height="480" onerror="this.parentElement.style.display='none'">
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="recipe-notes">
+      <div class="scaler" data-base="1" data-unit-zh="份" data-unit-en=" batch"></div>
+
+      <h3 data-en="Ingredients" data-zh="材料">材料</h3>
+      <div class="table-wrap" data-scale>
+        <!-- data-no-cards: 2 columns fit at 360px, and scale.js re-renders this block (phone-tables cards would be lost) -->
+        <table class="ing" data-no-cards>
+          <thead>
+            <tr>
+              <th data-en="Ingredient" data-zh="料">料</th>
+              <th class="num" data-en="Amount" data-zh="用量">用量</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td data-en="Bone-in short ribs, thick braising cut<span class='note'>Some oxtail can go in too.</span>" data-zh="牛仔骨（炖用厚切带骨块）<span class='note'>可以加一些牛尾。</span>">牛仔骨（炖用厚切带骨块）<span class='note'>可以加一些牛尾。</span></td><td class="num"><span class='scale-num'>2</span>–<span class='scale-num'>3</span> lb</td></tr>
+            <tr><td data-en="Pear" data-zh="梨">梨</td><td class="num" data-en="<span class='scale-num'>1</span>" data-zh="1 个">1 个</td></tr>
+            <tr><td data-en="Apple" data-zh="苹果">苹果</td><td class="num" data-en="<span class='scale-num'>1</span>" data-zh="1 个">1 个</td></tr>
+            <tr><td data-en="Onion" data-zh="洋葱">洋葱</td><td class="num" data-en="<span class='scale-num'>1</span>" data-zh="1 个">1 个</td></tr>
+            <tr><td data-en="Garlic, whole head" data-zh="大蒜（整头）">大蒜（整头）</td><td class="num" data-en="<span class='scale-num'>1</span>" data-zh="<span class='scale-num'>1</span> 头"><span class='scale-num'>1</span> 头</td></tr>
+            <tr><td data-en="Ginger" data-zh="生姜">生姜</td><td class="num" data-en="<span class='scale-num'>5</span>–<span class='scale-num'>8</span> thick slices" data-zh="<span class='scale-num'>5</span>–<span class='scale-num'>8</span> 大片"><span class='scale-num'>5</span>–<span class='scale-num'>8</span> 大片</td></tr>
+            <tr><td data-en="Carrot" data-zh="胡萝卜">胡萝卜</td><td class="num" data-en="<span class='scale-num'>1</span>" data-zh="1 根">1 根</td></tr>
+            <tr><td data-en="Potato<span class='note'>Russet for a fluffy, crumbly bite; Yukon Gold for firmer pieces that hold their shape. See the <a href='../study-topics/potato.html'>potato note</a>.</span>" data-zh="土豆<span class='note'>喜欢沙沙口感选 Russet；想紧实、不易煮散选 Yukon Gold。见<a href='../study-topics/potato.html'>土豆笔记</a>。</span>">土豆<span class='note'>喜欢沙沙口感选 Russet；想紧实、不易煮散选 Yukon Gold。见<a href='../study-topics/potato.html'>土豆笔记</a>。</span></td><td class="num" data-en="<span class='scale-num'>1</span>" data-zh="1 个">1 个</td></tr>
+            <tr><td data-en="Rice cakes (tteok)<span class='note'>Refrigerated supermarket ones: soak in water in the fridge ahead of time so they cook faster and turn soft and chewy again. Fresh ones skip this.</span>" data-zh="年糕<span class='note'>超市冷柜的年糕要提前泡水放冰箱，煮的时间短、口感能恢复软糯；新鲜年糕不用泡。</span>">年糕<span class='note'>超市冷柜的年糕要提前泡水放冰箱，煮的时间短、口感能恢复软糯；新鲜年糕不用泡。</span></td><td class="num" data-en="as you like" data-zh="适量">适量</td></tr>
+            <tr><td data-en="Green onion, to garnish" data-zh="葱（装饰）">葱（装饰）</td><td class="num" data-en="some" data-zh="适量">适量</td></tr>
+            <tr class="opt"><td data-en="Cheese (optional)<span class='note'>Mozzarella is the usual choice for this dish.</span>" data-zh="芝士（可省）<span class='note'>这道一般用马苏里拉。</span>">芝士（可省）<span class='note'>这道一般用马苏里拉。</span></td><td class="num" data-en="a handful" data-zh="适量">适量</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 data-en="Sauce" data-zh="酱料">酱料</h3>
+      <div class="table-wrap" data-scale>
+        <!-- data-no-cards: same reason as above -->
+        <table class="ing" data-no-cards>
+          <thead>
+            <tr>
+              <th data-en="Ingredient" data-zh="料">料</th>
+              <th class="num" data-en="Amount" data-zh="用量">用量</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td data-en="Gochujang<span class='note'>Go by how much meat you have; a little more or less is fine.</span>" data-zh="韩式辣酱 gochujang<span class='note'>看肉多少，多一点少一点不影响。</span>">韩式辣酱 gochujang<span class='note'>看肉多少，多一点少一点不影响。</span></td><td class="num" data-en="<span class='scale-num'>1</span>–2 tbsp" data-zh="<span class='scale-num'>1</span>–2 大勺"><span class='scale-num'>1</span>–2 大勺</td></tr>
+            <tr><td data-en="Soy sauce<span class='note'>About two small circles poured around the pot.</span>" data-zh="酱油<span class='note'>沿锅淋两小圈差不多。</span>">酱油<span class='note'>沿锅淋两小圈差不多。</span></td><td class="num">15 ml</td></tr>
+            <tr><td data-en="Fish sauce<span class='note'>Very salty, so go light.</span>" data-zh="鱼露<span class='note'>很咸，宁少勿多。</span>">鱼露<span class='note'>很咸，宁少勿多。</span></td><td class="num"><span class='scale-num'>5</span>–8 ml</td></tr>
+            <tr><td data-en="Coarse black pepper<span class='note'>Adds a little heat, not much.</span>" data-zh="黑胡椒碎<span class='note'>会多一点辣度，但不多。</span>">黑胡椒碎<span class='note'>会多一点辣度，但不多。</span></td><td class="num" data-en="to taste" data-zh="适量">适量</td></tr>
+            <tr><td data-en="Cooking wine or mirin" data-zh="料酒 或 味淋">料酒 或 味淋</td><td class="num" data-en="<span class='scale-num'>1</span>–<span class='scale-num'>2</span> swirls" data-zh="淋 <span class='scale-num'>1</span>–<span class='scale-num'>2</span> 圈">淋 <span class='scale-num'>1</span>–<span class='scale-num'>2</span> 圈</td></tr>
+            <tr><td data-en="Salt<span class='note'>Only if it still needs it.</span>" data-zh="盐<span class='note'>咸味不够再加，不一定要。</span>">盐<span class='note'>咸味不够再加，不一定要。</span></td><td class="num" data-en="to taste" data-zh="酌情">酌情</td></tr>
+            <tr class="sub"><td colspan="2" data-en="Optional" data-zh="可选">可选</td></tr>
+            <tr class="opt"><td data-en="Bay leaf" data-zh="月桂叶">月桂叶</td><td class="num" data-en="<span class='scale-num'>1</span>–<span class='scale-num'>2</span> leaves" data-zh="<span class='scale-num'>1</span>–2 片"><span class='scale-num'>1</span>–2 片</td></tr>
+            <tr class="opt"><td data-en="Gochugaru (Korean chili flakes)<span class='note'>Mostly for a brighter color; not very spicy.</span>" data-zh="韩式辣椒粉 gochugaru<span class='note'>主要提亮颜色，不怎么辣。</span>">韩式辣椒粉 gochugaru<span class='note'>主要提亮颜色，不怎么辣。</span></td><td class="num" data-en="<span class='scale-num'>1</span>–<span class='scale-num'>2</span> spoons" data-zh="<span class='scale-num'>1</span>–2 勺"><span class='scale-num'>1</span>–2 勺</td></tr>
+            <tr class="opt"><td data-en="Beef bouillon powder<span class='note'>For extra savoriness.</span>" data-zh="牛肉粉<span class='note'>味精类，提鲜。</span>">牛肉粉<span class='note'>味精类，提鲜。</span></td><td class="num" data-en="1 tsp" data-zh="1 小勺">1 小勺</td></tr>
+            <tr class="opt"><td data-en="Doenjang (Korean soybean paste)<span class='note'>For depth of flavor.</span>" data-zh="韩式大酱 doenjang<span class='note'>增加风味。</span>">韩式大酱 doenjang<span class='note'>增加风味。</span></td><td class="num" data-en="<span class='scale-num'>½</span> spoon" data-zh="半勺">半勺</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 data-en="Method" data-zh="做法">做法</h3>
+      <ol>
+        <li data-en="<b>Soak (optional):</b> soak the short ribs in cold water for 30 minutes to draw out blood. You can skip this and go straight to blanching." data-zh="<b>泡水（可省）：</b>牛仔骨冷水泡半小时去血水；也可以跳过，直接焯水。"><b>泡水（可省）：</b>牛仔骨冷水泡半小时去血水；也可以跳过，直接焯水。</li>
+        <li data-en="<b>Blanch:</b> start the ribs in cold water and bring to a boil. Keep boiling until no more blood comes out, then lift them out and rinse off all the scum under running water. Don't skip the rinse if you want a clean, bright sauce." data-zh="<b>焯水：</b>牛仔骨冷水下锅，水开后多煮一会儿，到完全不出血水，捞出用水把肉上的浮沫冲洗干净。想要汤汁清亮，这一步不能省。"><b>焯水：</b>牛仔骨冷水下锅，水开后多煮一会儿，到完全不出血水，捞出用水把肉上的浮沫冲洗干净。想要汤汁清亮，这一步不能省。</li>
+        <li data-en="<b>Fruit and aromatics juice:</b> peel the apple, pear, garlic, onion and ginger, blend with water into a purée, and strain. Pour a little more water over the pulp, stir and strain again to get the most out of it." data-zh="<b>打汁：</b>苹果、梨、大蒜、洋葱、生姜去皮，加水打成糊，过滤去渣。渣里再加点水搅一搅、再滤一遍，把味道用尽。"><b>打汁：</b>苹果、梨、大蒜、洋葱、生姜去皮，加水打成糊，过滤去渣。渣里再加点水搅一搅、再滤一遍，把味道用尽。</li>
+        <li data-en="<b>Into the pot:</b> put the blanched ribs in the pot, add the sauce ingredients, then the strained juice. The liquid should come level with the meat; top up with plain water if needed." data-zh="<b>下锅：</b>焯好洗净的肉放进锅里，加酱料，再倒入滤好的汁。液面和肉齐平，不够就加纯净水。"><b>下锅：</b>焯好洗净的肉放进锅里，加酱料，再倒入滤好的汁。液面和肉齐平，不够就加纯净水。</li>
+        <li data-en="<b>Braise:</b> bring to a boil over high heat, then simmer on medium-low for 1–2 hours, until the meat comes off the bone." data-zh="<b>炖：</b>大火煮开，转中小火炖 1–2 小时，炖到肉脱骨。"><b>炖：</b>大火煮开，转中小火炖 1–2 小时，炖到肉脱骨。</li>
+        <li data-en="<b>Vegetables and rice cakes:</b> add the cut carrot, potato and rice cakes. Carrot takes longest; for soft carrot, give it 2–3 minutes on its own before the rest goes in. No kitchen torch? Lay the cheese on 3 minutes after the vegetables go in and cover the pot to melt it." data-zh="<b>加配菜：</b>放入切好的胡萝卜、土豆和年糕。胡萝卜最耐煮，喜欢软的就先单独下锅多煮 2–3 分钟。没有火枪的话，蔬菜下锅 3 分钟后铺芝士，盖上锅盖让它融化。"><b>加配菜：</b>放入切好的胡萝卜、土豆和年糕。胡萝卜最耐煮，喜欢软的就先单独下锅多煮 2–3 分钟。没有火枪的话，蔬菜下锅 3 分钟后铺芝士，盖上锅盖让它融化。</li>
+        <li data-en="<b>Finish:</b> once the vegetables and rice cakes are as soft as you like, scatter the green onion and serve. With a torch, put the cheese on at the end and melt it with the flame." data-zh="<b>出锅：</b>蔬菜和年糕煮到自己喜欢的口感，撒葱出锅。有火枪的话，最后铺芝士用火枪烤化。"><b>出锅：</b>蔬菜和年糕煮到自己喜欢的口感，撒葱出锅。有火枪的话，最后铺芝士用火枪烤化。</li>
+      </ol>
+
+      <h3 data-en="Why only the strained juice" data-zh="为什么只用滤出的汁">为什么只用滤出的汁</h3>
+      <p data-en="Many recipes put the whole purée in the pot. The source author did that too and found the pulp darkens as it cooks, leaving the finished dish a dull, unappetizing brown. Using only the strained liquid keeps the color bright. If you are short on time, the purée still works; it just comes out darker." data-zh="很多做法是把果蔬糊整个倒进锅里煮。原帖作者也这样做过，发现糊糊在炖的过程中颜色会变深，成菜发暗、看着没食欲。只用滤出的汁，颜色更亮。时间不够的话直接下糊也能做，只是颜色深一些。">很多做法是把果蔬糊整个倒进锅里煮。原帖作者也这样做过，发现糊糊在炖的过程中颜色会变深，成菜发暗、看着没食欲。只用滤出的汁，颜色更亮。时间不够的话直接下糊也能做，只是颜色深一些。</p>
+
+      <h3 data-en="Tips" data-zh="小贴士">小贴士</h3>
+      <ul>
+        <li data-en="<b>Which ribs:</b> buy thick, bone-in chunks cut for braising (English cut; H Mart labels them for galbi-jjim, 찜갈비). The thin cross-cut strips sold for grilling (LA galbi / flanken) fall apart in a 1–2 hour braise." data-zh="<b>买哪种：</b>要买炖用的厚切带骨块（English cut，H Mart 标 galbi-jjim / 찜갈비 用）。烤肉用的横切薄片（LA galbi / flanken）炖 1–2 小时会散。"><b>买哪种：</b>要买炖用的厚切带骨块（English cut，H Mart 标 galbi-jjim / 찜갈비 用）。烤肉用的横切薄片（LA galbi / flanken）炖 1–2 小时会散。</li>
+        <li data-en="<b>Sweetness:</b> there is no added sugar; the sweetness comes from the pear, apple and mirin, plus the gochujang itself. For a more savory pot, use cooking wine instead of mirin and halve or drop the apple. Keep the pear; it is the base flavor of Korean braised ribs." data-zh="<b>甜度：</b>这道没有另外加糖，甜味来自梨、苹果和味淋，韩式辣酱本身也带甜。想偏咸鲜，用料酒不用味淋，苹果减半或不放；梨留着，它是韩式炖排骨的底味。"><b>甜度：</b>这道没有另外加糖，甜味来自梨、苹果和味淋，韩式辣酱本身也带甜。想偏咸鲜，用料酒不用味淋，苹果减半或不放；梨留着，它是韩式炖排骨的底味。</li>
+        <li data-en="<b>Timing the add-ins:</b> potato chunks need about 15 minutes; soaked rice cakes soften in about 5. To keep the rice cakes from going mushy and sticking to the bottom, add them once the potato is nearly done." data-zh="<b>下锅时间：</b>土豆块大约 15 分钟熟，泡过的年糕 5 分钟左右就软。怕年糕煮烂粘锅，可以等土豆快熟再下年糕。"><b>下锅时间：</b>土豆块大约 15 分钟熟，泡过的年糕 5 分钟左右就软。怕年糕煮烂粘锅，可以等土豆快熟再下年糕。</li>
+        <li data-en="<b>Fat:</b> short ribs are fatty. Skim the surface before the vegetables go in, or braise a day ahead, chill, lift off the set fat, then reheat and finish." data-zh="<b>去油：</b>牛仔骨油多。下配菜前先撇掉表面的油；或者提前一天炖好冷藏，第二天刮掉凝固的油，再加热、下配菜。"><b>去油：</b>牛仔骨油多。下配菜前先撇掉表面的油；或者提前一天炖好冷藏，第二天刮掉凝固的油，再加热、下配菜。</li>
+      </ul>
+
+      <div class="tip" data-en="To try. Ingredients and steps are from the source post, with the steps reworded and condensed. The four tips above (which ribs, sweetness, timing, fat) are additions, not from the post. Correct after the first batch." data-zh="待试。材料和步骤来自原帖，步骤是整理改写的；上面四条小贴士（买哪种、甜度、下锅时间、去油）是补充，不是原帖内容。做过一次后再修正。">待试。材料和步骤来自原帖，步骤是整理改写的；上面四条小贴士（买哪种、甜度、下锅时间、去油）是补充，不是原帖内容。做过一次后再修正。</div>
+
+      <p class="source" data-en="Source: Xiaohongshu, 筷子头, &quot;Sun Nong Dan short rib recipe&quot;." data-zh="来源：小红书 筷子头《Sun Nong Dan牛仔骨食谱！还原度高到离谱！》。">来源：小红书 筷子头《Sun Nong Dan牛仔骨食谱！还原度高到离谱！》。</p>
+    </div>
+  </main>
+  <footer data-en="Shara's Study Notes" data-zh="Shara的学习笔记">Shara's Study Notes</footer>
+  <script src="../assets/lang.js"></script>
+  <script src="../assets/scale.js"></script>
+</body>
+</html>
