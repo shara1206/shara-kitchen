@@ -6,3 +6,7 @@ desktop.ini
 Thumbs.db
 .DS_Store
 __*_test.txt
+# Claude scratch output and Python bytecode — local only, never published
+Claude outputs/
+__pycache__/
+*.pyc
