@@ -248,7 +248,9 @@ Food/
   sw.js               # service-worker stub — must stay at the root
   site.webmanifest    # home-screen install from index.html → opens index.html ("Study Notes")
   menu.webmanifest    # home-screen install from menu.html → opens menu.html ("Shara's Menu"); same icons
+  Claude outputs/     # scratch (patch scripts, drafts) — git-ignored, stays on the computer, never published
 ```
+`.gitignore` also keeps `__pycache__/`, `.backups/`, `.trash/` and OS junk out of the repo (it is public).
 
 ---
 
