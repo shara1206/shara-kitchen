@@ -1,6 +1,6 @@
 {
   "generated": true,
-  "total": 137,
+  "total": 138,
   "todo": 18,
   "sub_notes": 19,
   "categories": [
@@ -104,7 +104,7 @@
       "name_en": "Study Topics",
       "name_zh": "学习专题",
       "type": "study",
-      "count": 13
+      "count": 14
     },
     {
       "name_en": "Pages",
@@ -1980,6 +1980,23 @@
       "subtitle_zh": "4 篇笔记",
       "desc_en": "Labels → which bird → the sanhuang gap → which shop: what each claim is legally worth, brands ranked by breed and Cornucopia score, why a US bird is 47.5 days old and a sanhuang is 120, and the Seattle channels.",
       "desc_zh": "标签 → 选哪只 → 跟土三黄鸡的差距 → 去哪买：每个标签在法律上值多少、按品种与 Cornucopia 评分排的品牌、为什么美国鸡 47.5 天而三黄鸡 120 天，以及西雅图的渠道。",
+      "sub": false,
+      "status": "",
+      "role": ""
+    },
+    {
+      "title_en": "Canada · US · EU",
+      "title_zh": "加·美·欧对照",
+      "path": "study-topics/ca-us-eu-animal-food.html",
+      "slug": "ca-us-eu-animal-food",
+      "type": "study",
+      "category_en": "Study Topics",
+      "category_zh": "学习专题",
+      "image": null,
+      "subtitle_en": "Rules + bioaccumulation",
+      "subtitle_zh": "用药规则 + 生物累积",
+      "desc_en": "Hormones, ractopamine, rBST and antibiotics country by country, what organic changes in each, and which foods actually build up dioxins, PFAS, cadmium or mercury.",
+      "desc_zh": "激素、莱克多巴胺、rBST 和抗生素的三地规则，各地有机标准差在哪，以及哪些食物真的会累积二噁英、PFAS、镉或汞。",
       "sub": false,
       "status": "",
       "role": ""

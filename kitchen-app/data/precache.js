@@ -1,4 +1,4 @@
-self.__CACHE_VERSION__ = "shara-kitchen-47339ee6";
+self.__CACHE_VERSION__ = "shara-kitchen-0c4b6ff6";
 self.__PRECACHE__ = [
   "kitchen-app/index.html",
   "kitchen-app/manifest.webmanifest",
@@ -122,6 +122,7 @@ self.__PRECACHE__ = [
   "study-topics/seafood.html",
   "study-topics/beef.html",
   "study-topics/chicken.html",
+  "study-topics/ca-us-eu-animal-food.html",
   "study-topics/potato.html",
   "study-topics/vegetable-picking.html",
   "study-topics/pepper.html",
