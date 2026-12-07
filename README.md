@@ -20,6 +20,8 @@ ingredient study notes and cooking-technique guides — plus a phone app built f
 # version control: GitHub only — Pull before editing, Commit + Push after (backup.py retired 2026-11-30)
 python check.py                              # links, index/menu rules, bilingual, image sizes
 cd kitchen-app && python build-index.py      # refresh the app after index.html changes
+python assets/stickers/make_stickers.py --only NNN --lg NNN   # web copies of a new sticker (originals stay in Google Drive)
 ```
+(On a Mac use `python3`.) Working across computers — setup, Pull / Push, images: **`kitchen-app/DEPLOY.md`**.
 
 **Editing rules** (page placement, index/menu sync, bilingual markup, photos, verification) live in **`CLAUDE.md`**.
