@@ -1,6 +1,6 @@
 {
   "generated": true,
-  "total": 138,
+  "total": 139,
   "todo": 18,
   "sub_notes": 19,
   "categories": [
@@ -104,7 +104,7 @@
       "name_en": "Study Topics",
       "name_zh": "学习专题",
       "type": "study",
-      "count": 14
+      "count": 15
     },
     {
       "name_en": "Pages",
@@ -1929,6 +1929,23 @@
       "subtitle_zh": "9 种淀粉",
       "desc_en": "Corn, potato, tapioca, wheat, sweet potato, mung bean and more — amylose, clarity and set compared, which starch for thickening, gels, frying or velveting, why custard turns watery, and a regional name decoder.",
       "desc_zh": "玉米、土豆、木薯、澄粉、红薯、绿豆等淀粉的直链比例、透明度与凝固特性对比；勾芡、凝胶、炸物、上浆各用哪种；卡仕达为何变水；以及各地名称对照。",
+      "sub": false,
+      "status": "",
+      "role": ""
+    },
+    {
+      "title_en": "Vinegar",
+      "title_zh": "醋",
+      "path": "study-topics/vinegar.html",
+      "slug": "vinegar",
+      "type": "study",
+      "category_en": "Study Topics",
+      "category_zh": "学习专题",
+      "image": null,
+      "subtitle_en": "13 vinegars",
+      "subtitle_zh": "13 种醋",
+      "desc_en": "Rice, 9°, white, Zhenjiang, Shanxi aged, red, sweet, Japanese, sushi, cider, wine, balsamic and fruit vinegar — acidity, color, taste and which dish each suits, how to read 总酸 / 酿造 / 冰醋酸 on a label, and a strength converter for swaps.",
+      "desc_zh": "米醋、9 度米醋、白醋、镇江香醋、山西老陈醋、红醋、甜醋、日本米醋、寿司醋、苹果醋、葡萄酒醋、意大利香醋、果醋的酸度、颜色、风味和适合的菜；怎么看总酸、酿造、冰醋酸；以及换醋时的酸度换算器。",
       "sub": false,
       "status": "",
       "role": ""
