@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" data-zh-title="飘香排骨 — Shara的学习笔记">
+<head>
+<meta charset="UTF-8" />
+<meta name="robots" content="noindex" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fragrant Spiced Ribs — Shara's Study Notes</title>
+<link rel="stylesheet" href="../assets/lang.css" />
+<style>
+  :root { --bg:#fdf6ec; --card:#fff; --ink:#2b2b2b; --muted:#6b6b6b; --accent:#c97b3a; --accent-soft:#f3d9b1; --border:#ead7b7; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.7; font-family: 'Georgia', 'PingFang SC', 'Microsoft YaHei', serif; }
+  header { background: linear-gradient(135deg, var(--accent) 0%, #e0a060 100%); color: white; padding: 36px 24px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+  header .nav { max-width: min(92vw, 900px); margin: 0 auto 12px; font-family: 'Helvetica', 'PingFang SC', sans-serif; }
+  header .nav a { color: white; text-decoration: none; opacity: 0.9; font-size: 0.95rem; }
+  header .nav a:hover { opacity: 1; text-decoration: underline; }
+  main { max-width: min(92vw, 900px); margin: 0 auto; padding: 36px 24px 60px; }
+  .recipe-notes { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 24px 28px; margin-top: 0; }
+  .recipe-notes h3 { color: var(--accent); font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin: 22px 0 6px; }
+  .recipe-notes h3:first-child { margin-top: 0; }
+  .recipe-notes p { margin: 8px 0; line-height: 1.7; }
+  .recipe-notes ul, .recipe-notes ol { margin: 8px 0 8px 20px; padding: 0; }
+  .recipe-notes li { margin: 4px 0; line-height: 1.7; }
+  .recipe-notes a { color: var(--accent); }
+  .tip { background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; padding: 12px 16px; margin-top: 14px; font-size: 0.93rem; }
+  .source { color: var(--muted); font-size: 0.88rem; margin-top: 18px; }
+  footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 20px; border-top: 1px solid var(--border); margin-top: 40px; font-family: 'Helvetica', sans-serif; }
+  /* ── Ingredient tables ── */
+  .table-wrap { overflow-x: auto; }
+  table.ing { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  table.ing th, table.ing td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+  table.ing th { color: var(--accent); font-family: 'Helvetica', 'PingFang SC', sans-serif; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+  table.ing th.num, table.ing td.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  table.ing tr:last-child td { border-bottom: none; }
+  table.ing tr.opt td { color: var(--muted); }
+  table.ing tr.sub td { padding-top: 14px; color: var(--accent); font-family: 'Helvetica', 'PingFang SC', sans-serif; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; }
+  table.ing .note { display: block; color: var(--muted); font-size: 0.84rem; line-height: 1.5; margin-top: 2px; }
+  /* ── Header photo slot ── */
+  .header-title { max-width: min(92vw, 900px); margin: 0 auto; display: flex; align-items: center; gap: 16px; }
+  .header-text { flex: 1; min-width: 0; }
+  .header-title h1 { max-width: none; margin: 0; font-size: 2rem; line-height: 1.3; }
+  .header-title .meta { max-width: none; margin: 6px 0 0; opacity: 0.88; font-size: 0.9rem; font-style: italic; font-family: 'Helvetica', sans-serif; }
+  .final-photo { width: 180px; height: 180px; border-radius: 10px; overflow: hidden; flex-shrink: 0; box-shadow: 0 2px 10px rgba(0,0,0,0.25); border: 2px solid rgba(255,255,255,0.35); }
+  .final-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  @media (max-width: 640px) {
+    .header-title h1 { font-size: 1.5rem; }
+    .final-photo { width: 104px; height: 104px; }
+    main { padding: 22px 12px 48px; }
+    .recipe-notes { padding: 18px 16px; }
+  }
+  @media (max-width: 380px) {
+    .header-title h1 { font-size: 1.32rem; }
+    .final-photo { width: 84px; height: 84px; }
+    table.ing { font-size: 0.88rem; }
+    table.ing th, table.ing td { padding: 7px 6px; }
+  }
+  @media (max-width: 640px) { table.ing th.num { white-space: normal; } table.ing th, table.ing td { padding: 7px 6px; } }
+</style>
+</head>
+<body>
+  <header>
+    <div class="lang-toggle"><button type="button" data-lang="en" class="active">EN</button><button type="button" data-lang="zh">中文</button></div>
+    <div class="nav">
+      <a href="../index.html" data-en="&larr; Home" data-zh="&larr; 首页">&larr; Home</a>
+    </div>
+    <div class="header-title">
+      <div class="header-text">
+        <h1 data-en="Fragrant Spiced Ribs" data-zh="飘香排骨">Fragrant Spiced Ribs</h1>
+        <div class="meta" data-en="Pork · To try" data-zh="猪肉 · 待试">Pork · To try</div>
+      </div>
+      <div class="final-photo">
+        <img src="images/piaoxiang-paigu/Final.jpg" alt="piaoxiang-paigu" onerror="this.parentElement.style.display='none'">
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="recipe-notes">
+      <div class="scaler" data-base="1" data-unit-zh="份" data-unit-en=" batch"></div>
+
+      <p data-en="Ribs braised with 14 spices, fried until crisp, then tossed with chili and Sichuan peppercorn." data-zh="14 味香料卤入味，炸到外皮焦香，最后用干辣椒和花椒炒香。">14 味香料卤入味，炸到外皮焦香，最后用干辣椒和花椒炒香。</p>
+
+      <h3 data-en="Spice mix" data-zh="香料">香料</h3>
+      <div class="table-wrap" data-scale>
+        <!-- data-no-cards: short columns fit on phones, and scale.js re-renders this block -->
+        <table class="ing" data-no-cards>
+          <thead><tr><th data-en="Ingredient" data-zh="料">料</th><th class="num" data-en="1 kg ribs" data-zh="1 kg 排骨">1 kg 排骨</th><th class="num" data-en="Original sheet" data-zh="原单">原单</th></tr></thead>
+          <tbody>
+            <tr><td data-en="Star anise" data-zh="八角">八角</td><td class="num">0.6 g</td><td class="num"><span class='noscale'>12 g</span></td></tr>
+            <tr><td data-en="Cassia / cinnamon bark" data-zh="肉桂">肉桂</td><td class="num">0.6 g</td><td class="num"><span class='noscale'>12 g</span></td></tr>
+            <tr><td data-en="Bay leaf" data-zh="香叶">香叶</td><td class="num">0.6 g</td><td class="num"><span class='noscale'>12 g</span></td></tr>
+            <tr><td data-en="Licorice root" data-zh="甘草">甘草</td><td class="num">0.6 g</td><td class="num"><span class='noscale'>12 g</span></td></tr>
+            <tr><td data-en="Tsaoko (black cardamom)<span class='note'>Crack open and discard the seeds.</span>" data-zh="草果<span class='note'>拍裂，去籽。</span>">草果<span class='note'>拍裂，去籽。</span></td><td class="num">0.75 g</td><td class="num"><span class='noscale'>15 g</span></td></tr>
+            <tr><td data-en="Nutmeg" data-zh="肉豆蔻">肉豆蔻</td><td class="num">0.75 g</td><td class="num"><span class='noscale'>15 g</span></td></tr>
+            <tr><td data-en="Galangal, dried" data-zh="高良姜">高良姜</td><td class="num">0.75 g</td><td class="num"><span class='noscale'>15 g</span></td></tr>
+            <tr><td data-en="Lemongrass, dried" data-zh="香茅草">香茅草</td><td class="num">0.75 g</td><td class="num"><span class='noscale'>15 g</span></td></tr>
+            <tr><td data-en="Dried tangerine peel" data-zh="陈皮">陈皮</td><td class="num">0.4 g</td><td class="num"><span class='noscale'>7.5 g</span></td></tr>
+            <tr><td data-en="Angelica root (bai zhi), sulfur-free" data-zh="白芷（无硫）">白芷（无硫）</td><td class="num">1.9 g</td><td class="num"><span class='noscale'>37.5 g</span></td></tr>
+            <tr><td data-en="Fennel seed" data-zh="小茴香">小茴香</td><td class="num">2.3 g</td><td class="num"><span class='noscale'>45 g</span></td></tr>
+            <tr><td data-en="Cloves<span class='note'>Strong. Use half (about 0.5 g) the first time.</span>" data-zh="丁香<span class='note'>味道很冲，第一次建议减半，约 0.5 g。</span>">丁香<span class='note'>味道很冲，第一次建议减半，约 0.5 g。</span></td><td class="num">1.1 g</td><td class="num"><span class='noscale'>22.5 g</span></td></tr>
+            <tr><td data-en="Dried chili, cut<span class='note'>Half in the braise, half in the wok.</span>" data-zh="干辣椒段<span class='note'>一半卤，一半最后炒。</span>">干辣椒段<span class='note'>一半卤，一半最后炒。</span></td><td class="num">7.5 g</td><td class="num"><span class='noscale'>150 g</span></td></tr>
+            <tr><td data-en="Sichuan peppercorn<span class='note'>Half in the braise, half in the wok.</span>" data-zh="花椒<span class='note'>一半卤，一半最后炒。</span>">花椒<span class='note'>一半卤，一半最后炒。</span></td><td class="num">7.5 g</td><td class="num"><span class='noscale'>150 g</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 data-en="Ribs and braise" data-zh="排骨和卤汤">排骨和卤汤</h3>
+      <div class="table-wrap" data-scale>
+        <!-- data-no-cards: short columns fit on phones, and scale.js re-renders this block -->
+        <table class="ing" data-no-cards>
+          <thead><tr><th data-en="Ingredient" data-zh="料">料</th><th class="num" data-en="Amount" data-zh="用量">用量</th></tr></thead>
+          <tbody>
+            <tr><td data-en="Pork spare ribs, cut into 5–6 cm pieces" data-zh="猪肋排，剁 5–6 cm 段">猪肋排，剁 5–6 cm 段</td><td class="num">1000 g</td></tr>
+            <tr><td data-en="Water<span class='note'>Enough to just cover the ribs.</span>" data-zh="清水<span class='note'>刚好没过排骨。</span>">清水<span class='note'>刚好没过排骨。</span></td><td class="num">1500 ml</td></tr>
+            <tr><td data-en="Ginger, sliced" data-zh="姜，切片">姜，切片</td><td class="num">20 g</td></tr>
+            <tr><td data-en="Scallions" data-zh="葱">葱</td><td class="num" data-en="<span class='scale-num'>2</span> stalks" data-zh="2 根">2 根</td></tr>
+            <tr><td data-en="Cooking wine" data-zh="料酒">料酒</td><td class="num">30 ml</td></tr>
+            <tr><td data-en="Light soy sauce" data-zh="生抽">生抽</td><td class="num">30 ml</td></tr>
+            <tr><td data-en="Dark soy sauce" data-zh="老抽">老抽</td><td class="num">5 ml</td></tr>
+            <tr><td data-en="Salt<span class='note'>Taste the braise: it should be a little saltier than soup.</span>" data-zh="盐<span class='note'>尝卤汤，比平时喝的汤略咸就对了。</span>">盐<span class='note'>尝卤汤，比平时喝的汤略咸就对了。</span></td><td class="num">15 g</td></tr>
+            <tr><td data-en="Rock sugar<span class='note'>Only to round out the flavor; can be left out.</span>" data-zh="冰糖<span class='note'>只为提鲜，不会甜，可省。</span>">冰糖<span class='note'>只为提鲜，不会甜，可省。</span></td><td class="num">5 g</td></tr>
+            <tr><td data-en="Garlic, sliced (for the wok)" data-zh="蒜，切片（最后炒）">蒜，切片（最后炒）</td><td class="num" data-en="<span class='scale-num'>5</span> cloves" data-zh="5 瓣">5 瓣</td></tr>
+            <tr><td data-en="Frying oil" data-zh="炸油">炸油</td><td class="num" data-en="as needed" data-zh="适量">适量</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 data-en="Method" data-zh="做法">做法</h3>
+      <ol>
+        <li data-en="<b>Prepare the spices:</b> crack the tsaoko and remove the seeds. Soak everything except the chili and Sichuan peppercorn in warm water for 10–30 minutes, drain, and tie in a spice bag with half the chili and half the peppercorn." data-zh="<b>处理香料：</b>草果拍裂去籽。除干辣椒和花椒外，其余香料温水泡 10–30 分钟，沥干，和一半干辣椒、一半花椒一起装进料包。"><b>处理香料：</b>草果拍裂去籽。除干辣椒和花椒外，其余香料温水泡 10–30 分钟，沥干，和一半干辣椒、一半花椒一起装进料包。</li>
+        <li data-en="<b>Blanch:</b> start the ribs in cold water, bring to a boil, skim, then rinse with warm water." data-zh="<b>焯水：</b>排骨冷水下锅，煮开撇沫，捞出用温水冲净。"><b>焯水：</b>排骨冷水下锅，煮开撇沫，捞出用温水冲净。</li>
+        <li data-en="<b>Start the braise:</b> simmer the water, spice bag, ginger, scallions, wine, soy sauces, salt and sugar for 15 minutes." data-zh="<b>煮卤汤：</b>清水、料包、姜、葱、料酒、生抽、老抽、盐、冰糖一起小火煮 15 分钟。"><b>煮卤汤：</b>清水、料包、姜、葱、料酒、生抽、老抽、盐、冰糖一起小火煮 15 分钟。</li>
+        <li data-en="<b>Braise:</b> add the ribs, return to a boil, then cover and simmer gently for 30–35 minutes. Stop when a chopstick goes in but the meat still holds to the bone." data-zh="<b>卤：</b>下排骨，煮开后转小火，加盖卤 30–35 分钟。筷子能扎透、肉还挂在骨头上就停。"><b>卤：</b>下排骨，煮开后转小火，加盖卤 30–35 分钟。筷子能扎透、肉还挂在骨头上就停。</li>
+        <li data-en="<b>Steep:</b> turn off the heat and leave covered for 30 minutes so the flavor soaks in." data-zh="<b>焖泡：</b>关火，加盖泡 30 分钟入味。"><b>焖泡：</b>关火，加盖泡 30 分钟入味。</li>
+        <li data-en="<b>Dry:</b> lift out the ribs, drain, and pat completely dry. Wet ribs will spit hard in the oil." data-zh="<b>擦干：</b>捞出沥干，用厨房纸彻底擦干，有水会爆油。"><b>擦干：</b>捞出沥干，用厨房纸彻底擦干，有水会爆油。</li>
+        <li data-en="<b>Fry:</b> fry in batches at about 180°C / 355°F for 2–3 minutes, until browned and crisp at the edges." data-zh="<b>炸：</b>油温约 180°C，分批炸 2–3 分钟，表面金黄、边缘微焦。"><b>炸：</b>油温约 180°C，分批炸 2–3 分钟，表面金黄、边缘微焦。</li>
+        <li data-en="<b>Toss:</b> in a little oil over low heat, cook the garlic with the remaining chili and peppercorn until fragrant but not dark. Add the ribs, toss quickly and serve." data-zh="<b>炒香：</b>锅留少许底油，小火炒香蒜片和剩下的干辣椒、花椒，别炒黑。倒入排骨快速翻匀出锅。"><b>炒香：</b>锅留少许底油，小火炒香蒜片和剩下的干辣椒、花椒，别炒黑。倒入排骨快速翻匀出锅。</li>
+      </ol>
+
+      <h3 data-en="Tips" data-zh="小贴士">小贴士</h3>
+      <ul>
+        <li data-en="<b>Weighing small amounts:</b> use a 0.1 g scale. Or weigh a quarter of the original sheet without the chili and peppercorn (about 55 g), break it into small pieces and mix; use 11 g per 1 kg of ribs, enough for 5 batches." data-zh="<b>香料太少不好称：</b>用 0.1 g 的小秤。或者按原单的四分之一配好（不含干辣椒和花椒，约 55 g），掰碎混匀，每 1 kg 排骨用 11 g，够做 5 次。"><b>香料太少不好称：</b>用 0.1 g 的小秤。或者按原单的四分之一配好（不含干辣椒和花椒，约 55 g），掰碎混匀，每 1 kg 排骨用 11 g，够做 5 次。</li>
+        <li data-en="<b>If it tastes bitter or medicinal:</b> cut the cloves first, then the angelica root, and check that no tsaoko seeds went in." data-zh="<b>发苦或药味重：</b>先减丁香，再减白芷，并确认草果籽去干净了。"><b>发苦或药味重：</b>先减丁香，再减白芷，并确认草果籽去干净了。</li>
+        <li data-en="<b>Less heat and numbness:</b> chili and peppercorn are more than half of the original mix by weight. Halve both for a milder version." data-zh="<b>怕麻辣：</b>原单里干辣椒和花椒占了一半以上的重量，两样都减半会温和很多。"><b>怕麻辣：</b>原单里干辣椒和花椒占了一半以上的重量，两样都减半会温和很多。</li>
+      </ul>
+
+      <h3 data-en="Other versions to try" data-zh="其他可以试的配方">其他可以试的配方</h3>
+      <ul>
+        <li data-en="<b><a href='https://k.sina.cn/article_6601739566_1897e8d2e00100n3m8.html'>Quick home version</a> (try this first if short on time):</b> 400 g ribs, pressure-cooked with only bay, star anise and cassia, fried, then stir-fried with 100 g dried chili and 10 g Sichuan peppercorn. Few spices to buy; the flavor is mostly chili and numbing pepper, less layered." data-zh="<b><a href='https://k.sina.cn/article_6601739566_1897e8d2e00100n3m8.html'>家常快手版</a>（想省事先试这个）：</b>400 g 排骨，只用香叶、八角、桂皮，高压锅压熟后炸，再用 100 g 干辣椒、10 g 花椒炒香。香料好买，味道以麻辣为主，层次少一些。"><b><a href='https://k.sina.cn/article_6601739566_1897e8d2e00100n3m8.html'>家常快手版</a>（想省事先试这个）：</b>400 g 排骨，只用香叶、八角、桂皮，高压锅压熟后炸，再用 100 g 干辣椒、10 g 花椒炒香。香料好买，味道以麻辣为主，层次少一些。</li>
+        <li data-en="<b><a href='https://k.sina.cn/article_6500156444_18370841c00100dawe.html'>Lemongrass ribs</a>:</b> 4 kg ribs simmered 25 minutes with 500 g dried lemongrass and no ginger or scallion, fried, then tossed with chili, peppercorn and peanuts. A lighter, fresher dish and a different flavor." data-zh="<b><a href='https://k.sina.cn/article_6500156444_18370841c00100dawe.html'>香草排骨</a>：</b>4 kg 排骨配 500 g 干香茅草，不放葱姜，小火煮 25 分钟后炸，再和辣椒、花椒、花生米同炒。清香型，是另一种味道。"><b><a href='https://k.sina.cn/article_6500156444_18370841c00100dawe.html'>香草排骨</a>：</b>4 kg 排骨配 500 g 干香茅草，不放葱姜，小火煮 25 分钟后炸，再和辣椒、花椒、花生米同炒。清香型，是另一种味道。</li>
+      </ul>
+
+      <div class="tip" data-en="To try. Only the 14 spices and the &quot;Original sheet&quot; weights come from the video. It does not show how much meat they are for, so the 1 kg column is an estimate: 1/20 of the sheet, which puts the aromatics (without chili and peppercorn) at about 1.1% of the meat. The braise, times and steps were put together from similar braise-then-fry rib recipes. Correct after the first batch." data-zh="待试。只有 14 味香料和「原单」克数来自视频截图。截图没写配多少肉，「1 kg 排骨」一栏是估算：取原单的 1/20，香料（不含干辣椒和花椒）约占肉重 1.1%。卤汤、时间和步骤参考同类先卤后炸的排骨整理。做过一次后再修正。">待试。只有 14 味香料和「原单」克数来自视频截图。截图没写配多少肉，「1 kg 排骨」一栏是估算：取原单的 1/20，香料（不含干辣椒和花椒）约占肉重 1.1%。卤汤、时间和步骤参考同类先卤后炸的排骨整理。做过一次后再修正。</div>
+
+      <p class="source" data-en="Source: spice sheet from a short video post by 吃货抓香料." data-zh="来源：吃货抓香料的短视频《飘香排骨的香料配方》。">来源：吃货抓香料的短视频《飘香排骨的香料配方》。</p>
+    </div>
+  </main>
+  <footer data-en="Shara's Study Notes" data-zh="Shara的学习笔记">Shara's Study Notes</footer>
+  <script src="../assets/lang.js"></script>
+  <script src="../assets/scale.js"></script>
+</body>
+</html>

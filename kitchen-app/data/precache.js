@@ -1,4 +1,4 @@
-self.__CACHE_VERSION__ = "shara-kitchen-b4c83991";
+self.__CACHE_VERSION__ = "shara-kitchen-b18112e3";
 self.__PRECACHE__ = [
   "kitchen-app/index.html",
   "kitchen-app/manifest.webmanifest",
@@ -39,6 +39,7 @@ self.__PRECACHE__ = [
   "recipes/chashao.html",
   "recipes/jingjiang-rousi.html",
   "recipes/jiaoyan-paigu.html",
+  "recipes/piaoxiang-paigu.html",
   "recipes/kao-zhupai.html",
   "recipes/la-rou.html",
   "recipes/sichuan-xiangchang.html",

@@ -1,7 +1,7 @@
 window.__RECIPES__ = {
   "generated": true,
-  "total": 139,
-  "todo": 18,
+  "total": 140,
+  "todo": 19,
   "sub_notes": 19,
   "categories": [
     {
@@ -38,7 +38,7 @@ window.__RECIPES__ = {
       "name_en": "Pork (猪肉)",
       "name_zh": "猪肉",
       "type": "recipe",
-      "count": 9
+      "count": 10
     },
     {
       "name_en": "Beef & Lamb (牛羊肉)",
@@ -571,6 +571,23 @@ window.__RECIPES__ = {
       "desc_zh": "",
       "sub": false,
       "status": "",
+      "role": "dish"
+    },
+    {
+      "title_en": "Fragrant Spiced Ribs",
+      "title_zh": "飘香排骨",
+      "path": "recipes/piaoxiang-paigu.html",
+      "slug": "piaoxiang-paigu",
+      "type": "recipe",
+      "category_en": "Pork (猪肉)",
+      "category_zh": "猪肉",
+      "image": null,
+      "subtitle_en": "",
+      "subtitle_zh": "",
+      "desc_en": "",
+      "desc_zh": "",
+      "sub": false,
+      "status": "todo",
       "role": "dish"
     },
     {
