@@ -1,113 +1,116 @@
-# 用 GitHub Desktop 发布 Shara's Kitchen —— 详细步骤
-### （中文说明，括号里是软件上的英文按钮名。全程约 20 分钟。）
+# Shara's Kitchen —— 发布与跨电脑使用
+### （中文说明，括号里是软件上的英文按钮名。）
 
-**要点**：直接对着你的原文件夹 **`D:\Claude Projects\Food`** 操作，不需要那个 zip。
-`.backups`（备份快照）已被自动排除，只会上传约 4MB 的真正文件。
+网站已经发布在 GitHub Pages：
+- 网站：**https://shara1206.github.io/shara-kitchen/**
+- Kitchen App：**https://shara1206.github.io/shara-kitchen/kitchen-app/**
 
-**发布前注意**（网站会公开）：
-- 心愿单的访问密码由 Apps Script 核对（脚本属性 `WISH_PASSWORD`），不在网页源码里；没有正确密码的提交写不进表格。
-- `.gitignore` 只排除了 `.backups`；`Claude outputs/`、`__pycache__/` 这类杂项要么先删掉，要么加进 `.gitignore`。
-
----
-
-## 第 1 步 — 安装并登录 GitHub Desktop
-
-1. 打开 **https://desktop.github.com** → 点 **Download** 下载 → 安装 → 打开。
-2. 首次打开会让你登录：点 **Sign in to GitHub.com**。
-   - 没有账号：点 **Create your free account**，用邮箱注册（设用户名、密码，去邮箱填验证码），
-     然后回到 GitHub Desktop 登录。
-3. 它会问你的名字/邮箱（用于提交记录），一路 **Continue / Finish** 即可。
+GitHub 上的 `main` 分支一更新，网站约 1 分钟后自动更新。编辑规则在根目录的 `CLAUDE.md`（§7 版本管理）。
 
 ---
 
-## 第 2 步 — 把你的项目文件夹加进来
+## 东西放在哪
 
-1. 顶部菜单 **File → Add local repository**（添加本地仓库）。
-2. 点 **Choose…**，选择文件夹 **`D:\Claude Projects\Food`** → **Add repository**。
-3. 它会提示：*"This directory does not appear to be a Git repository"*
-   （这个目录还不是 Git 仓库）→ 点蓝字 **create a repository**（创建一个仓库）。
-4. 弹出 **Create a repository** 窗口：
-   - **Name**：自动填成 `Food`，你可以改成 `shara-kitchen`（可选，随意）。
-   - **Git ignore** 选 **None**（你已经有 `.gitignore` 了，不用再加）。
-   - **License** 选 **None**。
-   - 点 **Create repository**。
+| 东西 | 放在哪 | 说明 |
+|---|---|---|
+| 网页、压缩后的图、脚本、`CLAUDE.md` | GitHub：`github.com/shara1206/shara-kitchen`（`main`） | **唯一正本**，网站从这里发布 |
+| 贴纸原图、照片原图 | Google Drive：`My Drive/Photo/手帐素材/` | 原图库，**不进 git**（repo 是公开的，原图太大） |
+| 每台电脑上的 `shara-kitchen` 文件夹 | Windows：`D:\Github\Food\shara-kitchen`<br>Mac：`~/GitHub/shara-kitchen` | 工作副本，删了随时可以重新 Clone |
 
----
-
-## 第 3 步 — 第一次提交（Commit）
-
-1. 左侧 **Changes** 会列出要提交的文件（**不会**包含 `.backups`，放心）。
-2. 左下角 **Summary** 框里填：`Initial commit`（第一次提交）。
-3. 点蓝色的 **Commit to main** 按钮。
+不要把 `shara-kitchen` 放进任何同步盘（Google Drive、OneDrive、Dropbox，或 Mac 上开了 iCloud 同步的"文稿 / 桌面"）。
+同步盘会和 git 抢着改 `.git` 里的文件，可能把仓库弄坏。
 
 ---
 
-## 第 4 步 — 发布到 GitHub（Publish）
+## 新电脑第一次设置（约 10 分钟）
 
-1. 顶部中间会出现 **Publish repository**（发布仓库）按钮，点它。
-2. 弹窗里：
-   - **Name**：`shara-kitchen`（或保持 `Food`，都行）。
-   - ⚠️ **取消勾选 "Keep this code private"**（保持代码私有）——
-     免费版的网页托管（GitHub Pages）**必须是 Public 公开**。
-3. 点 **Publish repository**。
-4. 传完后，你的代码就在 github.com 上了。
-
----
-
-## 第 5 步 — 打开免费网页托管（GitHub Pages）
-
-1. 在 GitHub Desktop 顶部菜单 **Repository → View on GitHub**（在 GitHub 上查看），
-   会用浏览器打开你的仓库页面。
-2. 仓库页面上方点 **Settings**（设置）。
-3. 左侧边栏点 **Pages**。
-4. **Source**（来源）选 **Deploy from a branch**（从分支部署）。
-5. 下面 **Branch**：第一个下拉选 **main**；旁边文件夹保持 **/ (root)** → 点 **Save**。
-6. 等约 **1 分钟**，刷新页面，会出现一行绿字：
-   **"Your site is live at https://你的用户名.github.io/shara-kitchen/"**
+1. **装 GitHub Desktop**：打开 https://desktop.github.com → **Download** → 安装 → **Sign in to GitHub.com**，
+   用 `shara1206` 账号登录。名字 / 邮箱一路 **Continue / Finish**。
+2. **把网站下载到这台电脑**：顶部菜单 **File → Clone repository**（克隆仓库）→ **GitHub.com** 标签 →
+   选 `shara1206/shara-kitchen` → **Local path** 选上面表格里的位置 → **Clone**。
+3. **装 Python 3**（跑检查脚本用）。Windows 上命令是 `python`，Mac 上是 `python3`。
+   需要两个额外的包，在终端里各装一次：
+   ```bash
+   pip3 install pillow      # 贴纸脚本 make_stickers.py 要用（Windows：pip install pillow）
+   pip3 install pypinyin    # menu.html 拼音搜索 assets/menu_pinyin.py 要用
+   ```
+   `check.py` 和 `kitchen-app/build-index.py` 不需要额外的包。
+4. **装 Google Drive for desktop** 并登录（要处理贴纸原图的电脑才需要）。
+   贴纸脚本会自己找到 Drive 里的 `menu-stickers` 文件夹，Windows 和 Mac 都一样。
 
 ---
 
-## 第 6 步 — 先在电脑上测试
+## 每次改动：两种方式
 
-1. 你的 **app 地址** = 上面那行网址后面加 **`kitchen-app/`**：
-   **`https://你的用户名.github.io/shara-kitchen/kitchen-app/`**
-2. 在电脑浏览器打开它，应该能看到 **Shara's Kitchen**（搜索框 + 分类卡片）。
-   点一个分类、打开一个菜谱，确认能正常显示。
-   *（如果显示 404，再等 1 分钟刷新——Pages 首次生效有点慢。）*
+### A. 让 Claude 在云端改（任何设备都行，手机也可以）
+1. 跟 Claude 说要改什么。新页面的图片由 Shara 提供（见下面"图片"）。
+2. Claude 改好，跑 `check.py`（0 errors）和 `build-index.py`，推一个**分支**，开一个 **Pull request**。
+3. 你在 github.com 打开这个仓库 → **Pull requests** 标签 → 点进去 → 绿色 **Merge pull request** → **Confirm merge**。
+4. 约 1 分钟后网站更新。
+5. 合并以后，每台电脑上的副本都比 GitHub 旧了 —— 下次在哪台电脑开工，先 Pull（见 B 的第 1 步）。
+
+合错了也不要紧：Pull request 页面上有 **Revert** 按钮，一键撤销。
+
+### B. 在电脑上改（你自己改，或者本机的 Claude 改）
+GitHub Desktop 顶栏最右边的按钮会变：
+
+| 按钮显示 | 意思 | 做什么 |
+|---|---|---|
+| **Fetch origin** | 不确定 GitHub 上有没有新东西 | 点一下，只是去查，不改文件 |
+| **Pull origin ↓N** | GitHub 上有 N 个新提交 | 点它，下载到这台电脑 |
+| **Push origin ↑N** | 这台电脑有 N 个提交还没传 | 点它，传到 GitHub |
+| **Fetch origin**（没有数字） | 两边一致 | 可以开工 / 可以关电脑 |
+
+1. **开工**：确认左上角是 `shara-kitchen`、分支是 `main` → 点 **Fetch origin** → 变成 **Pull origin** 就点 →
+   按钮变回没有数字的 Fetch origin，再开始改。
+2. **改**：按 `CLAUDE.md` 的规则改。新增或挪动页面后要重建 app 数据：
+   `cd kitchen-app && python3 build-index.py`
+3. **检查**：`python3 check.py` → 必须 **0 errors**。
+4. **收工**：左边 **Changes** 列出改过的文件 → 左下角 **Summary** 写一句改了什么 → **Commit to main** →
+   按钮变成 **Push origin ↑1** → 点它 → 变回没有数字的 Fetch origin 才算收工。
+
+快捷键：Pull = Shift+Command+P（Windows：Ctrl+Shift+P），Push = Command+P（Windows：Ctrl+P）。
+
+### 两条铁律
+1. **开工先 Pull，收工一定 Push。** 一台电脑上留着没推的改动，换到别的电脑就看不到 —— 还会和别处的改动冲突。
+2. **同一页同一时间只在一个地方改。** Claude 开着还没 Merge 的 Pull request，就先别在电脑上改同一页。
 
 ---
 
-## 第 7 步 — 装到安卓手机上
+## 图片
 
-1. 手机打开 **Chrome**（第一次安装请用 Chrome）。
-2. 输入第 6 步那个 app 地址，打开。
-3. 点右上角 **⋮**（三个点）菜单。
-4. 点 **添加到主屏幕**（Add to Home screen，有的手机显示 **安装应用 / Install app**）。
-5. 确认 **添加 / 安装**。
-6. 回到手机主屏，就能看到 **Shara's Kitchen** 图标，点开是全屏的 app。
-7. 趁有网,先打开几个菜谱缓存一下,以后**没网也能用**。
+新页面的图由 Shara 提供。**原图只存 Google Drive，repo 只收压缩好的版本。**
 
-🎉 完成——你的菜谱 app 就在手机上了。
+| 图 | 原图放哪 | 网站用的版本 |
+|---|---|---|
+| 贴纸（插画） | `My Drive/Photo/手帐素材/menu-stickers/<分类>/NNN-菜名.png`，并在同一文件夹的 `菜名与文件对照表.csv` 加一行 | `assets/stickers/sm/NNN.webp`（菜单）+ `lg/NNN.webp`（有菜谱页才要） |
+| 成品 / 步骤照片 | `My Drive/Photo/手帐素材/recipe-photos/<页面名>/` | `<页面所在文件夹>/images/<页面名>/Final.jpg`，约 800px 宽、约 100 KB 的 JPEG |
+
+**做贴纸**（在装了 Drive 的电脑上，或者交给 Claude）：
+```bash
+python3 assets/stickers/make_stickers.py --only 236 --lg 236   # 新菜，有菜谱页
+python3 assets/stickers/make_stickers.py --only 236            # 新菜，只上菜单
+```
+然后在 `assets/stickers/index.csv` 加一行（脚本会提醒）。日常一定加 `--only`：不加就会重做全部约 235 张，
+Mac 上要先从 Drive 下载约 420 MB 原图。
 
 ---
 
-## 以后怎么更新（非常简单）
+## 手机上装 App
 
-1. 直接在 `D:\Claude Projects\Food` 里改文件（或让我帮你改好），改完运行 `python check.py`，确认 0 errors。
-2. 打开 GitHub Desktop，它会自动在左侧显示改动。
-3. 左下角填个 **Summary**（比如 `更新菜谱`）→ 点 **Commit to main**。
-4. 右上角点 **Push origin**（推送）。
-5. 网站约 1 分钟后更新;手机上的 app 下次打开会自动刷新。
+- **安卓（Chrome）**：打开 App 地址 → 右上角 **⋮** → **添加到主屏幕 / 安装应用**。
+- **iPhone / iPad（Safari）**：打开 App 地址 → 底部 **分享** 按钮 → **添加到主屏幕**。
 
-> **新增或挪动页面**时,还需要重新生成 app 的数据(`cd kitchen-app && python build-index.py`,要电脑装 Python)。
-> 到时候直接找我,我帮你重新生成好再让你 Commit + Push。
+装好后趁有网打开几个菜谱，之后没网也能看。网站更新后，App 下次打开会自动拿到新内容。
 
 ---
 
 ## 遇到问题
 
-- **没看到 "create a repository" 蓝字** → 确认第 2 步选的是 `D:\Claude Projects\Food` 这个文件夹。
-- **Publish 时找不到公开选项** → 就是把 **"Keep this code private" 的勾去掉**。
-- **Pages 显示 404** → 再等一会;确认 Branch=`main`、Folder=`/ (root)`,而且地址结尾是 `/kitchen-app/`。
-- **Chrome 没有"安装"选项** → 确认打开的是 `https://…github.io/…` 这个网址,不是电脑上的文件。
-- **任何一步卡住** → 把屏幕上显示的字告诉我,我一步步带你。
+- **Push 被拒绝（rejected / fetch first）** → GitHub 上有你这台电脑没有的新提交。先点 **Pull origin**，再 **Push**。
+- **Pull 时弹出冲突（conflict）** → 你和别处改了同一个文件的同一段。别乱点，截图发给 Claude。
+- **网站显示 404 或没更新** → 等 1–2 分钟再刷新；在仓库 **Settings → Pages** 确认 Source 是 **Deploy from a branch**、
+  Branch 是 **main**、文件夹是 **/ (root)**。
+- **贴纸脚本说找不到 Drive 文件夹** → 确认 Google Drive for desktop 开着并已登录；还不行就把文件夹路径作为第一个参数传进去。
+- **Chrome / Safari 没有"安装 / 添加到主屏幕"** → 确认打开的是 `https://shara1206.github.io/…`，不是电脑上的文件。
+- **心愿单** 的密码只在 Apps Script 的脚本属性 `WISH_PASSWORD` 里，不在网页、不在 repo —— repo 是公开的，任何密码都不要写进来。
